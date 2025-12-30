@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | CookVerse</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <h1 class="logo">🍳 CookVerse</h1>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="browse.html">Browse</a>
+      <a href="review.html">Submit Review</a>
+      <a href="profile.html">Profile</a>
+      <button id="logoutBtn" class="logout-btn" onclick="logout()">Logout</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+  <h2>Welcome to the Dashboard</h2>
+  <p>Explore, Create, and Manage your recipes!</p>
+  <div class="dashboard-options">
+    <button onclick="window.location.href='browse.html'">Browse Recipes</button>
+    <button onclick="window.location.href='review.html'">Submit a Review</button>
+    <button onclick="window.location.href='profile.html'">My Profile</button>
+    <button id="adminBtn" style="display:none;" onclick="window.location.href='admin.html'">Admin Panel</button>
+  </div>
+</section>
+
+
+  <!-- Section to show user reviews -->
+  <section id="reviewsSection" class="reviews">
+    <h2>Your Submitted Reviews</h2>
+    <input type="text" id="searchBar" placeholder="Search your recipes..." />
+    <div id="recipeContainer" class="recipe-container"></div>
+  </section>
+
+  <footer>
+    <p>© 2025 CookVerse</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Review | CookVerse</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+     <header>
+    <h1 class="logo">🍳 CookVerse</h1>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="browse.html">Browse</a>
+      <a href="review.html">Submit Review</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+   <h2>Submit a Recipe Review</h2>
+    <form id="reviewForm">
+      <input type="text" id="recipeTitle" placeholder="Recipe Title" required />
+      <input type="text" id="category" placeholder="Category" required />
+      <textarea id="description" placeholder="Your Review..." required></textarea>
+      <input type="number" id="rating" placeholder="Rating (1–5)" min="1" max="5" required />
+      <button type="submit">Submit Review</button>
+    </form>
+
+    <h3>All Reviews</h3>
+    <div id="allReviews" class="card-container"></div>
+  </section>
+
+   <footer>
+    <p>© 2025 CookVerse</p>
+   </footer>
+
+   <script src="./reviews.js"></script>
+</body>
+</html>

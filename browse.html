@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Recipes | CookVerse</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+     <header>
+    <h1 class="logo">🍳 CookVerse</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="browse.html">Browse</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Browse Delicious Recipes</h2>
+     <input type="text" id="searchInput" placeholder="Search recipes..." />
+    <div id="recipeList" class="card-container">
+      <!-- Recipe cards will appear here -->
+    </div>
+     <h3>Add a New Recipe</h3>
+    <form id="addRecipeForm">
+      <input type="text" id="recipeTitle" placeholder="Recipe Title" required />
+      <input type="text" id="recipeCategory" placeholder="Category" required />
+      <textarea id="recipeDescription" placeholder="Description" required></textarea>
+      <input type="number" id="recipeRating" placeholder="Rating (1-5)" min="1" max="5" required />
+      <button type="submit">Add Recipe</button>
+    </form>
+  </section>
+
+   <footer>
+    <p>© 2025 CookVerse</p>
+   </footer>
+
+   <script src="./recipes.js"></script>
+</body>
+</html>
